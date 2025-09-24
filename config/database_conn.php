@@ -1,9 +1,9 @@
 <?php
 
-$dsn = "mysql:host=sql108.infinityfree.com;dbname=news_app";
+$dsn = "mysql:host=;dbname=";
 
-$dbusername = "if0_40010326";
-$dbpassword = "m1l5obNuPQVBUc";
+$dbusername = "";
+$dbpassword = "";
 
 try {
     $pdo = new PDO($dsn,$dbusername,$dbpassword);
